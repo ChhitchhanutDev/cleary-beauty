@@ -1,0 +1,15 @@
+*{
+margin: 0;
+padding: 0;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+@import '_variables.scss';
+@import '_mixin.scss';
+@import 'page-section/_navbar.scss';
+@import 'page-section/home/_wel-sec.scss';
+@import 'page-section/home/_tip-sec.scss';
+@import 'page-section/home/_story-sec.scss';
+@import 'page-section/_footer.scss';
+@import 'page-section/home/_responsive.scss';

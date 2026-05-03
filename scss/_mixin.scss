@@ -1,0 +1,18 @@
+@import '_variables.scss';
+
+
+
+
+@mixin sec-title{
+    text-align: center;
+    font-size: 2.2rem;
+    color: $primary-color;
+    margin-bottom: 30px;
+};
+
+@mixin sec-title-phone{
+    text-align: center;
+    font-size: 1.4rem;
+    color: $primary-color;
+    margin-bottom: 20px;
+};

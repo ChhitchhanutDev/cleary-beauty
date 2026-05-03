@@ -1,0 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+@import '_variables.scss';
+@import '_mixin.scss';
+@import 'page-section/_navbar.scss';
+@import '../scss/page-section/products-cmt/_wel-sec.scss';
+@import '../scss/page-section/products-cmt/_dc-products-sec.scss';
+@import '../scss/page-section/products-cmt/_products-sec.scss';
+@import 'page-section/_footer.scss';
+@import './page-section/products-cmt/_responsive.scss';
